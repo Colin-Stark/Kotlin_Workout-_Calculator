@@ -1,0 +1,36 @@
+<resources>
+<!--    FORM RESOURCES-->
+    <string name="app_name">A2_COLLINS</string>
+    <string name="app_Header">Log your workout</string>
+    <string name="workoutType">Work Out Type</string>
+    <string name="workoutName"> Work Out Name</string>
+    <string name="workOutHint"> Enter name for workout </string>
+    <string name="cardioToggleButton">Cardio</string>
+    <string name="strengthToggleButton">Strength</string>
+    <string name="flexibilityToggleButton">Flexibility</string>
+    <string name="durationTextView">Duration (minutes)</string>
+    <string name="durationHint">Enter duration in minutes.</string>
+    <string name="intensityTextView">Intensity</string>
+    <string name="intensityLow">Low</string>
+    <string name="intensityMedium">Medium</string>
+    <string name="intensityHigh">High</string>
+    <string name="stretchSwitch">Included Stretching</string>
+    <string name="warmupSwitch">Included Warm-up</string>
+    <string name="cooldownSwitch">Included Cool-down</string>
+    <string name="workoutBonusSwitch">Outdoor Workout</string>
+    <string name="logWorkoutButton">Log Workout</string>
+    <string name="resetButton">Reset Form</string>
+<!--    END OF FORM RESOURCE-->
+    
+<!--   SUMMARY RESOURCE -->
+    <string name="summaryHeader">Workout Summary</string>
+    <string name="workoutDetails">Workout Details</string>
+    <string name="durationLabel">Duration: </string>
+    <string name="extraHeader"> Workout Extras</string>
+    <string name="stretchSummary"> Stretch (4 min)</string>
+    <string name="warmupSummary"> Warm Up (6 min)</string>
+    <string name="cooldownSummary"> Cool Down (5 min)</string>
+    <string name="outdoorSummary"> Outdoor Workout (10 min)</string>
+<!--    END OF SUMMARY RESOURCE-->
+    
+</resources>

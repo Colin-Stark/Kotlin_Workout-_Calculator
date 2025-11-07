@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Summary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="50dp"
+        android:orientation="vertical">
+
+<!--        Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/summaryHeader"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"/>
+<!--        Header End-->
+
+<!--        calories Burned-->
+        <TextView
+            android:id="@+id/caloriesBurnedTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textStyle="bold"
+            android:textSize="60sp"
+            android:layout_marginVertical="30dp"
+            android:textColor="@color/accent_green"
+            />
+<!--        Calories Burned Ending-->
+
+<!--        Summary Details-->
+        <TextView
+            android:id="@+id/summaryDetailsTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/workoutDetails"
+            android:textSize="24sp"
+            android:padding="20dp"
+            />
+<!--        Summary Details Ending-->
+
+<!--        Workout Type-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:tint="@color/accent_green"
+                android:src="@drawable/baseline_fitness_center_24"
+                />
+
+            <TextView
+                android:id="@+id/workoutTypeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/workoutDetails"
+                android:textStyle="italic"
+                android:textSize="16sp"
+                android:paddingStart="10dp"
+                />
+
+        </LinearLayout>
+<!--        Workout Type Ending-->
+
+<!--        Duration Label-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:tint="@color/accent_green"
+                android:src="@drawable/outline_aod_watch_24"
+                />
+            <TextView
+                android:id="@+id/durationTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/durationLabel"
+                android:textStyle="italic"
+                android:textSize="16sp"
+                android:paddingStart="10dp"
+                />
+        </LinearLayout>
+<!--        Duration Label Ending-->
+
+<!--        Intensity Label-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:tint="@color/accent_green"
+                android:src="@drawable/outline_bolt_24"
+                />
+            <TextView
+                android:id="@+id/intensityTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/intensityTextView"
+                android:textStyle="italic"
+                android:textSize="16sp"
+                android:paddingStart="10dp"
+                />
+        </LinearLayout>
+<!--        Intensity Label Ending-->
+
+        <!--        Extra Details-->
+        <TextView
+            android:id="@+id/summaryExtraDetailsTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/extraHeader"
+            android:textSize="24sp"
+            android:padding="20dp"
+            />
+        <!--        Summary Details Ending-->
+
+<!--        Stretching Label-->
+        <LinearLayout
+            android:id="@+id/stretchLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:tint="@color/accent_green"
+                android:src="@drawable/outline_airline_seat_recline_extra_24"
+                />
+            <TextView
+                android:id="@+id/stretchingTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/stretchSummary"
+                android:textStyle="italic"
+                android:textSize="16sp"
+                android:paddingStart="10dp"
+                />
+        </LinearLayout>
+<!--        Stretching Label Ending-->
+
+<!--        Warm Up Label-->
+        <LinearLayout
+            android:id="@+id/warmUpLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:tint="@color/accent_green"
+                android:src="@drawable/outline_bath_soak_24"
+                />
+            <TextView
+                android:id="@+id/warmupTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/warmupSummary"
+                android:textStyle="italic"
+                android:textSize="16sp"
+                android:paddingStart="10dp"
+                />
+        </LinearLayout>
+<!--        Warm Up Label Ending-->
+
+<!--        Cool Down Label-->
+        <LinearLayout
+            android:id="@+id/coolDownLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:tint="@color/accent_green"
+                android:src="@drawable/outline_airwave_24"
+                />
+            <TextView
+                android:id="@+id/cooldownTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cooldownSummary"
+                android:textStyle="italic"
+                android:textSize="16sp"
+                android:paddingStart="10dp"
+                />
+        </LinearLayout>
+<!--        Cool Down Label Ending-->
+
+<!--        Outdoor Bonus-->
+        <LinearLayout
+            android:id="@+id/bonusLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                app:tint="@color/accent_green"
+                android:src="@drawable/outline_digital_out_of_home_24"
+                />
+            <TextView
+                android:id="@+id/outdoorTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/outdoorSummary"
+                android:textStyle="italic"
+                android:textSize="16sp"
+                android:paddingStart="10dp"
+                />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="30dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="24dp"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+        <!--    App Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="@string/app_Header"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:layout_marginVertical="24dp"/>
+        <!--    End of App Header -->
+
+        <!--    Work Out TextView -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/workoutName"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginVertical="24dp"
+            />
+        <!--    End of Work Out TextView -->
+
+        <!--    Outlined Text Field for Work Out Name Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/workOutNameTextField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/workOutHint">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                />
+
+        </com.google.android.material.textfield.TextInputLayout>
+        <!--    End of Outlined Text Field for Work Out Name Input -->
+
+        <!--    Workout Type TextView -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/workoutType"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginVertical="24dp"/>
+        <!--    End of Workout Type TextView -->
+
+        <!--    Toggle Button Group for Workout Type Selection -->
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/toggleButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            android:layout_gravity="center">
+
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/cardioBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/cardioToggleButton"/>
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/strengthBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/strengthToggleButton"/>
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/flexibilityBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/flexibilityToggleButton" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <!--    End of Toggle Button Group for Workout Type Selection -->
+
+        <!--    Duration TextView -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/durationTextView"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginVertical="24dp"
+            />
+        <!--    End of Duration TextView -->
+
+        <!--    Outlined Text Field for Duration Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/durationTextField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:startIconDrawable="@drawable/baseline_access_time_24"
+            app:startIconTint="@color/accent_green"
+            android:hint="@string/durationHint">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                />
+
+        </com.google.android.material.textfield.TextInputLayout>
+        <!--    End of Outlined Text Field for Duration Input -->
+
+
+        <!--    Intensity TextView -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/intensityTextView"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginVertical="24dp"
+            />
+        <!--    End of Intensity TextView -->
+
+        <!--    Toggle Button Group for Intensity Selection -->
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/intensityToggleButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            android:layout_marginVertical="16dp"
+            android:layout_gravity="center">
+
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/lowIntensityBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/intensityLow"/>
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/mediumIntensityBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/intensityMedium"/>
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/highIntensityBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/intensityHigh" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <!--    End of Toggle Button Group for Intensity Selection -->
+
+        <!--    Switch for Stretching Option -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/stretchSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:textStyle="bold"
+            app:thumbTint="@color/white"
+            app:trackTint="@color/switch_track_tint"
+            android:layout_marginVertical="8dp"
+            android:text="@string/stretchSwitch"/>
+        <!--    End of Switch for Stretching Option -->
+
+        <!--    Switch for Warm-up Option -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/warmUpSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:textStyle="bold"
+            app:thumbTint="@color/white"
+            app:trackTint="@color/switch_track_tint"
+            android:layout_marginVertical="8dp"
+            android:text="@string/warmupSwitch"/>
+        <!--    End of Switch for Warm-up Option -->
+
+        <!--    Switch for Cool-down Option -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/coolDownSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:textStyle="bold"
+            app:thumbTint="@color/white"
+            app:trackTint="@color/switch_track_tint"
+            android:layout_marginVertical="8dp"
+            android:text="@string/cooldownSwitch"/>
+        <!--    End of Switch for Cool-down Option -->
+
+        <!--    Switch for Bonus Workout Option -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/bonusWorkoutSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:textStyle="bold"
+            app:thumbTint="@color/white"
+            app:trackTint="@color/switch_track_tint"
+            android:layout_marginVertical="8dp"
+            android:text="@string/workoutBonusSwitch"/>
+        <!--    End of Switch for Bonus Workout Option -->
+
+<!--        Reset Button -->
+        <Button
+            android:id="@+id/resetFormBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/accent_green"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:text="@string/resetButton"/>
+<!--        End of Reset Button -->
+
+<!--        Log Workout Button -->
+        <Button
+            android:id="@+id/logWorkoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:backgroundTint="@color/accent_green"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center"
+            android:text="@string/logWorkoutButton"/>
+<!--        End of Log Workout Button -->
+
+
+
+    </LinearLayout>
+
+</ScrollView>
